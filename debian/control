@@ -10,7 +10,7 @@ Vcs-Browser: https://salsa.debian.org/jacobmealey/janet
 
 Package: janet
 Section: interpreters
-Architecture: same
+Architecture: any
 Multi-Arch: foreign
 Depends:
  libjanet1.43,
