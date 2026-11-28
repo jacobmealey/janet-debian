@@ -3,7 +3,6 @@ janet (1.43.0-2) unstable; urgency=medium
   * Acknowledge Lua code in copyright and include full expat
     licence. Closes: #1155611
   * Fixup Description stanza based on DFSG feedback
-  * Change architecture to same (from many) from multiarch hinter
 
  -- Jacob Mealey <jacobmealey.maine@gmail.com>  Sat, 28 Nov 2026 15:26:41 -0500
 
